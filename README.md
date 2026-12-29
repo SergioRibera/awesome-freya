@@ -2,8 +2,6 @@
 
 A curated list of the best projects built with [Freya](https://github.com/freya-rs/freya), the cross-platform native GUI library for Rust.
 
-[Website](https://freyaui.dev) · [GitHub](https://github.com/freya-rs/freya) · [Documentation](https://docs.rs/freya) · [Examples](https://github.com/freya-rs/freya/tree/main/examples)
-
 ## Contents
 
 - [Applications](#applications)
