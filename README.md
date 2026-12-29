@@ -16,8 +16,6 @@ A curated list of the best projects built with [Freya](https://github.com/freya-
 
 ## Developer Tools
 
-- <img src="https://github.com/marc2332.png?size=32" width="16" height="16" alt=""> [freya-lenar](https://github.com/marc2332/freya-lenar) - A simple code runner for [Lenar](https://github.com/marc2332/lenar). · ⭐ 0 · updated 3 years ago
-- <img src="https://github.com/synkdev.png?size=32" width="16" height="16" alt=""> [Synk](https://github.com/synkdev/synk) - Versatile and lightweight GPU-accelerated Vim-like modal text editor. · ⭐ 3 · updated 2 years ago
 - <img src="https://github.com/marc2332.png?size=32" width="16" height="16" alt=""> [Valin](https://github.com/marc2332/valin) - Cross-platform code editor made with Freya and Rust. · ⭐ 324 · updated 6 months ago
 - <img src="https://github.com/Planckify-Labs.png?size=32" width="16" height="16" alt=""> [Zendia Desktop](https://github.com/Planckify-Labs/zendia-desktop) - A Liquid Glass browser for Linux and Windows with profiles, AI agents and vim keys, on Ladybird's engine. · ⭐ 34 · updated this month
 
@@ -30,7 +28,6 @@ A curated list of the best projects built with [Freya](https://github.com/freya-
 
 ## Games
 
-- <img src="https://github.com/mmwaikar.png?size=32" width="16" height="16" alt=""> [freya-wordle](https://github.com/mmwaikar/freya-wordle) - Wordle game in Rust using Freya. · ⭐ 0 · updated 1 year ago
 
 ## Media
 
@@ -49,7 +46,6 @@ A curated list of the best projects built with [Freya](https://github.com/freya-
 ## Utilities & System
 
 - <img src="https://github.com/stevenxxiu.png?size=32" width="16" height="16" alt=""> [Dogky](https://github.com/stevenxxiu/dogky) - A custom Conky-like Linux system monitor written in Rust. · ⭐ 6 · updated this month
-- <img src="https://github.com/marc2332.png?size=32" width="16" height="16" alt=""> [freya-hackernews](https://github.com/marc2332/freya-hackernews) - A Freya client for Hacker News. · ⭐ 3 · updated 4 years ago
 - <img src="https://github.com/Nitrolaunch.png?size=32" width="16" height="16" alt=""> [Nitrolaunch](https://github.com/Nitrolaunch/nitrolaunch) - The supercharged Minecraft launcher and server manager. · ⭐ 174 · updated this month
 - <img src="https://github.com/Polyfrost.png?size=32" width="16" height="16" alt=""> [OneLauncher](https://github.com/Polyfrost/OneLauncher) - The repository for the OneClient Minecraft launcher. · ⭐ 501 · updated this month
 - <img src="https://github.com/BiNiCKNiCH.png?size=32" width="16" height="16" alt=""> [QuasarDock](https://github.com/BiNiCKNiCH/quasardock-freya) - A native app launcher written in Rust with Freya. · ⭐ 0 · updated 1 month ago
