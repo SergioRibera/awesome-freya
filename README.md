@@ -35,7 +35,6 @@ A curated list of the best projects built with [Freya](https://github.com/freya-
 ## Media
 
 - <img src="https://github.com/Wilovy09.png?size=32" width="16" height="16" alt=""> [Aural](https://github.com/Wilovy09/aural) - A YouTube Music client for desktop, Android phones and Android TV, written in Rust with Freya. · ⭐ 3 · updated 2 months ago
-- <img src="https://github.com/GT-610.png?size=32" width="16" height="16" alt=""> [Freya-NLE](https://github.com/GT-610/Freya-NLE) - Non-linear video editor with AviUtl's editing model. · ⭐ 15 · updated this month
 - <img src="https://github.com/SpikeHD.png?size=32" width="16" height="16" alt=""> [Orbolay](https://github.com/SpikeHD/Orbolay) - Quick, small, performant, multi-platform Discord overlay alternative, for every client. · ⭐ 213 · updated this month
 - <img src="https://github.com/andunieee.png?size=32" width="16" height="16" alt=""> [Podmaster](https://github.com/andunieee/podmaster) - A podcast player for desktop and Android with RSS, Nostr and YouTube support. · ⭐ 0 · updated this month
 
