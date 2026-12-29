@@ -25,16 +25,14 @@ A curated list of the best projects built with [Freya](https://github.com/freya-
 
 - [FlipFlop](https://github.com/andunieee/flipflop) - Share files, texts, music and a scratchpad directly with your devices, peer to peer, over LAN, Bluetooth or the internet ([flipflop.name](https://flipflop.name)).
 - [frebe](https://github.com/andunieee/frebe) - A hyperb client drawn with Freya, for desktop and Android.
-- [freya-cop](https://github.com/andunieee/freya-cop) - A Freya client for the Cassis Order Protocol: hypereffect pages over iroh, with invoices in and out.
 - [OpenVPN-GUI](https://github.com/sylecium/OpenVPN-GUI) - Native OpenVPN GUI for Linux written in Rust with Freya, with privilege separation through a system daemon.
-- [Peersus](https://github.com/axxa-dev/Peersus) - Consent-based file transfer and device connection for Linux and Android, written in Rust.
 - [Sendling](https://github.com/SergioRibera/sendling) - Quick Share compatible file sharing for Windows, Linux and macOS.
 
-### Games
+## Games
 
 - [freya-wordle](https://github.com/mmwaikar/freya-wordle) - Wordle game in Rust using Freya.
 
-### Media
+## Media
 
 - [Aural](https://github.com/Wilovy09/aural) - A YouTube Music client for desktop, Android phones and Android TV, written in Rust with Freya.
 - [Cathode](https://github.com/andunieee/cathode) - A batteries-included YouTube player for the desktop powered by yt-dlp and mpv.
@@ -42,7 +40,7 @@ A curated list of the best projects built with [Freya](https://github.com/freya-
 - [Orbolay](https://github.com/SpikeHD/Orbolay) - Quick, small, performant, multi-platform Discord overlay alternative, for every client.
 - [Podmaster](https://github.com/andunieee/podmaster) - A podcast player for desktop and Android with RSS, Nostr and YouTube support.
 
-### Productivity & Notes
+## Productivity & Notes
 
 - [Notinplus](https://github.com/SergioRibera/notinplus) - Handwriting, markdown notes, PDF annotation and Bible in one app, synced between your devices.
 - [OCSM](https://github.com/nemesisx00/ocsm) - An open source desktop application for managing TTRPG character sheets.
@@ -51,7 +49,7 @@ A curated list of the best projects built with [Freya](https://github.com/freya-
 - [Simple Calendar](https://github.com/andunieee/simple-calendar) - A simple desktop calendar application built with Rust and Freya.
 - [Synapso](https://github.com/webergnr/synapso) - A fast notes and canvas workspace.
 
-### Utilities & System
+## Utilities & System
 
 - [AzuDM](https://github.com/AzuSystem/azudm) - Linux Display Manager for AzuOS / Azura Desktop.
 - [Dogky](https://github.com/stevenxxiu/dogky) - A custom Conky-like Linux system monitor written in Rust.
