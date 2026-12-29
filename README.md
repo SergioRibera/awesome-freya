@@ -20,7 +20,7 @@ A curated list of the best projects built with [Freya](https://github.com/freya-
 
 ## File Sharing & Networking
 
-- <img src="https://raw.githubusercontent.com/andunieee/flipflop/master/assets/side.png" width="16" height="16" alt=""> [FlipFlop](https://github.com/andunieee/flipflop) ⭐ 300 - Share files, texts, music and a scratchpad directly with your devices, peer to peer, over LAN, Bluetooth or the internet ([flipflop.name](https://flipflop.name)). · updated this month
+- <img src="https://raw.githubusercontent.com/andunieee/flipflop/master/assets/side.png" width="16" height="16" alt=""> [FlipFlop](https://github.com/andunieee/flipflop) ⭐ 300 - Share files, texts, music and a scratchpad directly with your devices, peer to peer, over LAN, Bluetooth or the internet. · updated this month
 - <img src="https://raw.githubusercontent.com/andunieee/frebe/master/packaging/icons/256.png" width="16" height="16" alt=""> [frebe](https://github.com/andunieee/frebe) ⭐ 1 - A hyperb client drawn with Freya, for desktop and Android. · updated this month
 - <img src="https://raw.githubusercontent.com/sylecium/OpenVPN-GUI/main/src-tauri/icons/128x128.png" width="16" height="16" alt=""> [OpenVPN-GUI](https://github.com/sylecium/OpenVPN-GUI) ⭐ 2 - Native OpenVPN GUI for Linux written in Rust with Freya, with privilege separation through a system daemon. · updated this month
 - <img src="https://raw.githubusercontent.com/SergioRibera/sendling/main/design/logo/kit/export/app-icon.png" width="16" height="16" alt=""> [Sendling](https://github.com/SergioRibera/sendling) ⭐ 2 - Quick Share compatible file sharing for Windows, Linux and macOS. · updated this month
