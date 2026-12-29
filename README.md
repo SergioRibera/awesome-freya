@@ -1,4 +1,6 @@
-# Awesome Freya 🦀
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+
+# Awesome Freya
 
 A curated list of the best projects built with [Freya](https://github.com/freya-rs/freya), the cross-platform native GUI library for Rust.
 
