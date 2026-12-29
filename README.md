@@ -28,6 +28,7 @@ A curated list of the best projects built with [Freya](https://github.com/freya-
 
 ### File Sharing & Networking
 
+- [FlipFlop](https://github.com/andunieee/flipflop) - Share files, texts, music and a scratchpad directly with your devices, peer to peer, over LAN, Bluetooth or the internet ([flipflop.name](https://flipflop.name)).
 - [frebe](https://github.com/andunieee/frebe) - A hyperb client drawn with Freya, for desktop and Android.
 - [freya-cop](https://github.com/andunieee/freya-cop) - A Freya client for the Cassis Order Protocol: hypereffect pages over iroh, with invoices in and out.
 - [OpenVPN-GUI](https://github.com/sylecium/OpenVPN-GUI) - Native OpenVPN GUI for Linux written in Rust with Freya, with privilege separation through a system daemon.
