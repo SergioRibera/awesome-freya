@@ -6,25 +6,22 @@ A curated list of the best projects built with [Freya](https://github.com/freya-
 
 ## Contents
 
-- [Applications](#applications)
-  - [Developer Tools](#developer-tools)
-  - [File Sharing & Networking](#file-sharing--networking)
-  - [Games](#games)
-  - [Media](#media)
-  - [Productivity & Notes](#productivity--notes)
-  - [Utilities & System](#utilities--system)
+- [Developer Tools](#developer-tools)
+- [File Sharing & Networking](#file-sharing--networking)
+- [Games](#games)
+- [Media](#media)
+- [Productivity & Notes](#productivity--notes)
+- [Utilities & System](#utilities--system)
 - [Contributing](#contributing)
 
-## Applications
-
-### Developer Tools
+## Developer Tools
 
 - [freya-lenar](https://github.com/marc2332/freya-lenar) - A simple code runner for [Lenar](https://github.com/marc2332/lenar).
 - [Synk](https://github.com/synkdev/synk) - Versatile and lightweight GPU-accelerated Vim-like modal text editor.
 - [Valin](https://github.com/marc2332/valin) - Cross-platform code editor made with Freya and Rust.
 - [Zendia Desktop](https://github.com/Planckify-Labs/zendia-desktop) - A Liquid Glass browser for Linux and Windows with profiles, AI agents and vim keys, on Ladybird's engine.
 
-### File Sharing & Networking
+## File Sharing & Networking
 
 - [FlipFlop](https://github.com/andunieee/flipflop) - Share files, texts, music and a scratchpad directly with your devices, peer to peer, over LAN, Bluetooth or the internet ([flipflop.name](https://flipflop.name)).
 - [frebe](https://github.com/andunieee/frebe) - A hyperb client drawn with Freya, for desktop and Android.
