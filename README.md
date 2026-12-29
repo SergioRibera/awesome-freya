@@ -48,9 +48,7 @@ A curated list of the best projects built with [Freya](https://github.com/freya-
 
 ## Utilities & System
 
-- <img src="https://github.com/AzuSystem.png?size=32" width="16" height="16" alt=""> [AzuDM](https://github.com/AzuSystem/azudm) - Linux Display Manager for AzuOS / Azura Desktop. · ⭐ 4 · updated 1 month ago
 - <img src="https://github.com/stevenxxiu.png?size=32" width="16" height="16" alt=""> [Dogky](https://github.com/stevenxxiu/dogky) - A custom Conky-like Linux system monitor written in Rust. · ⭐ 6 · updated this month
-- <img src="https://github.com/JadedBlueEyes.png?size=32" width="16" height="16" alt=""> [fendapp](https://github.com/JadedBlueEyes/fendapp) - A desktop calculator with currency conversion, low resource usage and unit-aware calculations. · ⭐ 11 · updated 4 months ago
 - <img src="https://github.com/marc2332.png?size=32" width="16" height="16" alt=""> [freya-hackernews](https://github.com/marc2332/freya-hackernews) - A Freya client for Hacker News. · ⭐ 3 · updated 4 years ago
 - <img src="https://github.com/Nitrolaunch.png?size=32" width="16" height="16" alt=""> [Nitrolaunch](https://github.com/Nitrolaunch/nitrolaunch) - The supercharged Minecraft launcher and server manager. · ⭐ 174 · updated this month
 - <img src="https://github.com/Polyfrost.png?size=32" width="16" height="16" alt=""> [OneLauncher](https://github.com/Polyfrost/OneLauncher) - The repository for the OneClient Minecraft launcher. · ⭐ 501 · updated this month
