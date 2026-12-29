@@ -13,8 +13,6 @@ A curated list of the best projects built with [Freya](https://github.com/freya-
   - [Media](#media)
   - [Productivity & Notes](#productivity--notes)
   - [Utilities & System](#utilities--system)
-- [Libraries & Components](#libraries--components)
-- [Templates & Examples](#templates--examples)
 - [Contributing](#contributing)
 
 ## Applications
@@ -68,30 +66,11 @@ A curated list of the best projects built with [Freya](https://github.com/freya-
 - [Quiver](https://github.com/piny4man/quiver) - Save sets of browser tabs and open each set in one window, with a CLI and optional self-hosted sync.
 - [Unilux](https://github.com/Zutyosh/Unilux) - A Somnium Space launcher for Linux with install, launch and debug support.
 
-## Libraries & Components
-
-- [Echo UI](https://github.com/Wilovy09/echo-ui) - A simple component library for Freya.
-- [freya-extras](https://github.com/RobertasJ/freya-extras) - Useful extras for the Freya GUI framework.
-- [freya-gstreamer](https://github.com/Zomatree/freya-gstreamer) - Video component for Freya powered by GStreamer.
-- [freya-icons](https://github.com/marc2332/freya-icons) - Thousands of icons ready to be used in Freya.
-- [freya-material](https://github.com/awesome-freya/freya-material) - Material You design for Freya.
-- [freya-motion](https://github.com/awesome-freya/freya-motion) - More than just animations for Freya.
-- [freya-term](https://github.com/kemokempo/freya-term) - Basic terminal emulator widget based on the Freya GUI framework.
-- [freya-virtual-list](https://github.com/usukage40/freya-virtual-list) - A virtual list component for Freya.
-- [FreyaCN](https://github.com/brightmadueke/freyacn) - Tailwind-inspired styling and JSON-driven theming for Freya, plus HTML-like elements (div, input, button, checkbox, radio, …).
-- [shadcn-freya](https://github.com/Wilovy09/shadcn-freya) - shadcn-style components for Freya.
-
-## Templates & Examples
-
-- [Dioxus2Freya](https://github.com/tnagata/Dioxus2Freya) - A guide and examples for migrating from Dioxus to Freya 0.5.
-- [freya-template](https://github.com/marc2332/freya-template) - Simple template for Freya.
-- [Official examples](https://github.com/freya-rs/freya/tree/main/examples) - Examples covering built-in components and Freya features.
-
 ## Contributing
 
 Contributions are welcome, and **everything goes through GitHub issues — pull requests are closed automatically.**
 
-To propose a project, [open an issue](https://github.com/andunieee/awesome-freya/issues/new?template=propose-project.yml) using the **Propose a project** template. Include:
+To propose a project, [open an issue](https://github.com/andunieee/awesome-freya/issues/new?labels=project-proposal&title=%5BProject%5D+) with the `project-proposal` label. Include:
 
 - The project name and canonical repository URL
 - A short, factual description

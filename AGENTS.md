@@ -10,7 +10,7 @@ There are two agent roles: **Proposer** and **Reviewer/Maintainer**.
 
 1. Read `README.md` and check that the project is not already listed.
 2. Verify the project is public and actually uses Freya (for example, a `freya` dependency in its `Cargo.toml` or clear Freya usage in its source/README).
-3. Open a GitHub issue with the `project-proposal` label using the **Propose a project** template. If working from the CLI:
+3. Open a GitHub issue with the `project-proposal` label using the format below. If working from the CLI:
 
    ```sh
    gh issue create \
