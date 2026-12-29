@@ -11,7 +11,6 @@ A curated list of the best projects built with [Freya](https://github.com/freya-
 - [Media](#media)
 - [Productivity & Notes](#productivity--notes)
 - [Utilities & System](#utilities--system)
-- [Contributing](#contributing)
 
 ## Developer Tools
 
@@ -50,8 +49,4 @@ A curated list of the best projects built with [Freya](https://github.com/freya-
 
 ## Contributing
 
-Everything goes through GitHub issues — pull requests are closed automatically.
-
-To propose a project, [open an issue](https://github.com/andunieee/awesome-freya/issues/new?labels=project-proposal&title=%5BProject%5D+) with the `project-proposal` label. Include the project name, repository URL, a short description, and the category (plus a website or demo link if available).
-
-Agents should follow [AGENTS.md](AGENTS.md).
+To propose a project, [open an issue](https://github.com/andunieee/awesome-freya/issues/new?labels=project-proposal&title=%5BProject%5D+) with the `project-proposal` label. Include the project name, repository URL, a short description, and the category (plus a website or demo link if available). Same if you think a project should be removed.

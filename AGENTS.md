@@ -36,6 +36,5 @@ For each issue:
   - <img src="LOGO_URL" width="16" height="16" alt=""> [Name](REPO_URL) ⭐ 123 - Description. · updated this month
   ```
 
-  Use the repository's logo or app icon, then commit and push to `main`, comment, and close the issue.
+  Use the repository's logo (or a logo taken from the repository's README), app icon, or the author picture if all else fails. Then commit and push to `main`, comment, and close the issue.
 - **Decline:** comment the reason and close the issue.
-- Close any open pull requests, asking the author to open an issue instead. Never merge PRs or use branches for listing updates.
