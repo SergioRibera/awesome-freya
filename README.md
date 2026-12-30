@@ -29,6 +29,7 @@ A curated list of the best projects built with [Freya](https://github.com/freya-
 - <img src="https://raw.githubusercontent.com/Wilovy09/aural/main/assets/logos/aural_icon.png" width="16" height="16" alt=""> [Aural](https://github.com/Wilovy09/aural) ⭐ 3 - A YouTube Music client for desktop, Android phones and Android TV, written in Rust with Freya. · updated 2 months ago
 - <img src="https://raw.githubusercontent.com/SpikeHD/Orbolay/main/assets/icons/orbolay.png" width="16" height="16" alt=""> [Orbolay](https://github.com/SpikeHD/Orbolay) ⭐ 213 - Quick, small, performant, multi-platform Discord overlay alternative, for every client. · updated this month
 - <img src="https://raw.githubusercontent.com/andunieee/podmaster/master/assets/logo.svg" width="16" height="16" alt=""> [Podmaster](https://github.com/andunieee/podmaster) ⭐ 0 - A podcast player for desktop and Android with RSS, Nostr and YouTube support. · updated this month
+- <img src="https://raw.githubusercontent.com/SergioRibera/ferricast/main/assets/brand/png/ferricast-symbol-16.png" width="16" height="16" alt=""> [Ferricast](https://github.com/SergioRibera/ferricast) ⭐ 3 - Cast your screen to, and receive casts from, AirPlay, Chromecast and Miracast devices, in one native Rust desktop app. · updated this month
 
 ## Productivity & Notes
 
